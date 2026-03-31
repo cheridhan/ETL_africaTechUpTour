@@ -1,0 +1,11 @@
+{"timestamp":"2026-03-30T23:25:47.551905Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-30T23:25:47.552262Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/library_etl_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-30T23:25:47.625938Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:47.626049Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:47.626133Z","level":"info","event":"Current task name:transform_ds3","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:47.626174Z","level":"info","event":"Dag name:library_etl","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:55.091160Z","level":"info","event":"✓ ds3_clean → /opt/airflow/data/bronze/transformed/ds3_clean.csv","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:55.205126Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-30T23:25:55.220650Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:55.220755Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:55.220884Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): transform_ds3>","logger":"task.stdout"}

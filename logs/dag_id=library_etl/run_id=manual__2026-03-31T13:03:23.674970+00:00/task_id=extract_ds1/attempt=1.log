@@ -1,0 +1,11 @@
+{"timestamp":"2026-03-31T13:03:43.005982Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-31T13:03:43.006618Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/library_etl_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-31T13:03:43.319016Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:03:43.319407Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:03:43.319819Z","level":"info","event":"Current task name:extract_ds1","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:03:43.319918Z","level":"info","event":"Dag name:library_etl","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:03:50.107875Z","level":"info","event":"✓ DS1 extracted: 957,559 books, 654,021 authors, 2,775 categories","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:03:50.449952Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-31T13:03:50.469356Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:03:50.469498Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:03:50.469635Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): extract_ds1>","logger":"task.stdout"}

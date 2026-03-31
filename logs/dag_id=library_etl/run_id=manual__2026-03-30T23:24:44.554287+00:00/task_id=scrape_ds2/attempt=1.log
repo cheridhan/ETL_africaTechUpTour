@@ -1,0 +1,61 @@
+{"timestamp":"2026-03-30T23:25:14.662261Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-30T23:25:14.662638Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/library_etl_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-30T23:25:14.852953Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:14.853187Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:14.853553Z","level":"info","event":"Current task name:scrape_ds2","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:14.853704Z","level":"info","event":"Dag name:library_etl","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:23.926117Z","level":"info","event":"Page 1/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:33.082168Z","level":"info","event":"Page 2/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:42.500385Z","level":"info","event":"Page 3/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:25:51.819161Z","level":"info","event":"Page 4/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:26:00.974091Z","level":"info","event":"Page 5/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:26:10.401465Z","level":"info","event":"Page 6/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:26:19.931918Z","level":"info","event":"Page 7/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:26:29.348344Z","level":"info","event":"Page 8/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:26:38.530995Z","level":"info","event":"Page 9/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:26:47.919236Z","level":"info","event":"Page 10/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:26:57.264461Z","level":"info","event":"Page 11/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:27:07.016472Z","level":"info","event":"Page 12/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:27:16.430974Z","level":"info","event":"Page 13/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:27:25.848547Z","level":"info","event":"Page 14/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:27:35.151338Z","level":"info","event":"Page 15/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:27:44.398998Z","level":"info","event":"Page 16/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:27:54.425231Z","level":"info","event":"Page 17/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:28:03.610435Z","level":"info","event":"Page 18/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:28:12.871786Z","level":"info","event":"Page 19/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:28:22.322643Z","level":"info","event":"Page 20/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:28:31.647909Z","level":"info","event":"Page 21/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:28:40.952725Z","level":"info","event":"Page 22/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:28:50.307183Z","level":"info","event":"Page 23/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:28:59.554381Z","level":"info","event":"Page 24/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:29:08.953705Z","level":"info","event":"Page 25/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:29:18.325958Z","level":"info","event":"Page 26/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:29:28.898982Z","level":"info","event":"Page 27/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:29:38.298782Z","level":"info","event":"Page 28/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:29:48.061460Z","level":"info","event":"Page 29/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:29:57.458181Z","level":"info","event":"Page 30/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:30:06.758497Z","level":"info","event":"Page 31/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:30:16.682211Z","level":"info","event":"Page 32/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:30:25.992620Z","level":"info","event":"Page 33/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:30:35.320750Z","level":"info","event":"Page 34/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:30:44.742977Z","level":"info","event":"Page 35/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:30:54.118030Z","level":"info","event":"Page 36/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:31:03.632920Z","level":"info","event":"Page 37/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:31:13.160366Z","level":"info","event":"Page 38/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:31:23.767946Z","level":"info","event":"Page 39/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:31:33.088312Z","level":"info","event":"Page 40/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:31:42.378994Z","level":"info","event":"Page 41/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:31:51.851395Z","level":"info","event":"Page 42/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:32:01.172701Z","level":"info","event":"Page 43/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:32:10.438008Z","level":"info","event":"Page 44/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:32:19.839629Z","level":"info","event":"Page 45/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:32:29.012967Z","level":"info","event":"Page 46/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:32:38.331169Z","level":"info","event":"Page 47/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:32:47.955891Z","level":"info","event":"Page 48/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:32:58.174796Z","level":"info","event":"Page 49/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:07.427476Z","level":"info","event":"Page 50/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:07.441219Z","level":"info","event":"✓ saved 1000 books → /opt/airflow/data/bronze/books_to_scrape.json","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:07.441960Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-30T23:33:07.454667Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:07.454761Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:07.454877Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): scrape_ds2>","logger":"task.stdout"}

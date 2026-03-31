@@ -1,0 +1,16 @@
+{"timestamp":"2026-03-30T23:08:45.891324Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-30T23:08:45.891807Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/library_etl_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-30T23:08:46.069081Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:08:46.069264Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:08:46.069494Z","level":"info","event":"Current task name:scrape_ds2","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:08:46.069535Z","level":"info","event":"Dag name:library_etl","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:08:46.070735Z","level":"info","event":"✓ data directories ready under /opt/airflow/data","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:08:55.256749Z","level":"info","event":"Page 1/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:09:04.543579Z","level":"info","event":"Page 2/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:09:13.933283Z","level":"info","event":"Page 3/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:09:24.052836Z","level":"info","event":"Page 4/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:09:33.513228Z","level":"info","event":"Page 5/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:09:42.789243Z","level":"info","event":"Page 6/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:09:51.978182Z","level":"info","event":"Page 7/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:10:01.153354Z","level":"info","event":"Page 8/50 scraped — 20 books","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:10:10.748720Z","level":"info","event":"Page 9/50 scraped — 20 books","logger":"task.stdout"}

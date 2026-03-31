@@ -1,0 +1,8 @@
+apache-airflow
+pydantic
+requests
+beautifulsoup4
+psycopg2-binary
+pyspark
+minio
+pendulum

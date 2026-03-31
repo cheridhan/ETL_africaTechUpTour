@@ -1,0 +1,12 @@
+{"timestamp":"2026-03-31T13:04:48.448227Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-31T13:04:48.448893Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/library_etl_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-31T13:04:48.586487Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:04:48.586645Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:04:48.586802Z","level":"info","event":"Current task name:transform_ds3","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:04:48.586853Z","level":"info","event":"Dag name:library_etl","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:04:50.015934Z","level":"info","event":"✓ DS3 extracted: 271,360 books, 1,149,780 ratings","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:05:01.234747Z","level":"info","event":"✓ ds3_clean → /opt/airflow/data/bronze/transformed/ds3_clean.csv","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:05:01.431382Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-31T13:05:01.465508Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:05:01.465770Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-31T13:05:01.466173Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): transform_ds3>","logger":"task.stdout"}

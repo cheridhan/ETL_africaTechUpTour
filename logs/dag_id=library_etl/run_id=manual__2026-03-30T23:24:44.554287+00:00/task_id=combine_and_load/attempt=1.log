@@ -1,0 +1,13 @@
+{"timestamp":"2026-03-30T23:33:14.982444Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-30T23:33:14.982802Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/library_etl_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-30T23:33:15.054996Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:15.055109Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:15.055291Z","level":"info","event":"Current task name:combine_and_load","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:15.055362Z","level":"info","event":"Dag name:library_etl","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:16.272802Z","level":"info","event":"✓ 270,691 books → /opt/airflow/data/silver/library_cleaned.csv","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:16.288666Z","level":"info","event":"✓ 270,691 books written to silver/library_cleaned.csv","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:16.288622Z","level":"info","event":"Done. Returned value was: 270691","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-30T23:33:16.288820Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019d4110-5ca9-7a75-bd3b-4d8540755fa3'), task_id='combine_and_load', dag_id='library_etl', run_id='manual__2026-03-30T23:24:44.554287+00:00', try_number=1, dag_version_id=UUID('019d410b-c70d-7efb-9a36-0880f8ef95eb'), map_index=-1, hostname='2d70f4c97a98', context_carrier={}, task=<Task(_PythonDecoratedOperator): combine_and_load>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=0, start_date=datetime.datetime(2026, 3, 30, 23, 33, 14, 768369, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None)","logger":"task","filename":"task_runner.py","lineno":1522}
+{"timestamp":"2026-03-30T23:33:16.311298Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:16.311385Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-30T23:33:16.311452Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): combine_and_load>","logger":"task.stdout"}

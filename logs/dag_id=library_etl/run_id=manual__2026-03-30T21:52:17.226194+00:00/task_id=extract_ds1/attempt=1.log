@@ -1,0 +1,6 @@
+{"timestamp":"2026-03-30T21:52:20.690611Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-30T21:52:20.691029Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/library_etl_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-30T21:52:20.878342Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-30T21:52:20.878485Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-30T21:52:20.878630Z","level":"info","event":"Current task name:extract_ds1","logger":"task.stdout"}
+{"timestamp":"2026-03-30T21:52:20.878711Z","level":"info","event":"Dag name:library_etl","logger":"task.stdout"}
